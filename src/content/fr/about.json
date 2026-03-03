@@ -1,0 +1,29 @@
+{
+  "hero": {
+    "title": "Qu'est-ce que les tests autonomiques?",
+    "subtitle": "Comprendre votre système nerveux autonome"
+  },
+  "content": {
+    "intro": "Le système nerveux autonome (SNA) contrôle de nombreuses fonctions involontaires du corps, notamment la fréquence cardiaque, la pression artérielle, la digestion et la régulation de la température. Les tests autonomiques évaluent le bon fonctionnement de ce système.",
+    "services": [
+      "Test de table basculante (TTB) — évalue la réponse de la pression artérielle et de la fréquence cardiaque aux changements de position",
+      "Variabilité de la fréquence cardiaque (VFC) — mesure les variations battement par battement",
+      "Test quantitatif du réflexe axonal sudomoteur (QSART) — évalue la fonction des glandes sudoripares",
+      "Test sudomoteur thermorégulateur (TST) — cartographie les zones de transpiration anormale",
+      "Manœuvre de Valsalva — teste les réponses réflexes cardiovasculaires et autonomiques",
+      "Test de respiration profonde — évalue la variation de la fréquence cardiaque avec la respiration"
+    ]
+  },
+  "conditions": {
+    "title": "Conditions que nous évaluons",
+    "items": [
+      "Hypotension orthostatique",
+      "Syndrome de tachycardie orthostatique posturale (STOP)",
+      "Syncope vasovagale",
+      "Neuropathie autonomique diabétique",
+      "Maladie de Parkinson et troubles apparentés",
+      "Neuropathie des petites fibres",
+      "Hyperhidrose et anhidrose"
+    ]
+  }
+}

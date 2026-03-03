@@ -1,0 +1,98 @@
+---
+import Page from "../../layouts/Page.astro";
+import HeroSection from "../../components/sections/HeroSection.astro";
+import content from "../../content/fr/instructions.json";
+---
+<Page
+  title="Instructions pour les patients — Laboratoire de tests autonomiques"
+  lang="fr"
+  locale="fr"
+  description="Comment se préparer à votre rendez-vous de tests réflexes autonomiques à l'Hôpital général juif."
+>
+  <HeroSection title={content.hero.title} subtitle={content.hero.subtitle} />
+
+  <div class="max-w-3xl mx-auto px-4 py-12 lg:py-20 space-y-12">
+
+    <!-- Comment se préparer -->
+    <section>
+      <h2 class="text-2xl font-bold text-neutral-dark dark:text-white border-b border-slate-200 dark:border-slate-700 pb-2 mb-4">
+        {content.prepare.title}
+      </h2>
+      <div class="space-y-5">
+        {content.prepare.subsections.map((sub) => (
+          <div>
+            <p class="font-semibold text-neutral-dark dark:text-slate-100">
+              {sub.subtitle}{sub.subtitle_note ? ` — ` : ""}
+              {sub.subtitle_note && <span class="font-normal text-primary">{sub.subtitle_note}</span>}
+            </p>
+            <ul class="mt-2 space-y-1">
+              {sub.items.map((item) => (
+                <li class="flex items-start space-x-2">
+                  <span class="mt-2 w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0"></span>
+                  <span class="text-neutral-gray dark:text-slate-300">{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <!-- Médicaments -->
+    <section>
+      <h2 class="text-2xl font-bold text-neutral-dark dark:text-white border-b border-slate-200 dark:border-slate-700 pb-2 mb-4">
+        {content.medications.title}
+      </h2>
+      <p class="font-semibold text-neutral-dark dark:text-slate-100">{content.medications.body}</p>
+      <ul class="mt-2 space-y-1 mb-5">
+        {content.medications.intro_items.map((item) => (
+          <li class="flex items-start space-x-2">
+            <span class="mt-2 w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0"></span>
+            <span class="text-neutral-gray dark:text-slate-300">{item}</span>
+          </li>
+        ))}
+      </ul>
+      <div class="overflow-x-auto rounded-lg border border-slate-200 dark:border-slate-700">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-primary text-white">
+              <th class="text-left px-4 py-3 font-semibold">Médicament</th>
+              <th class="text-left px-4 py-3 font-semibold">Instructions</th>
+            </tr>
+          </thead>
+          <tbody>
+            {content.medications.table.map((row, i) => (
+              <tr class={i % 2 === 0 ? "bg-white dark:bg-dark-bg" : "bg-neutral-light dark:bg-dark-surface"}>
+                <td class="px-4 py-2.5 text-neutral-dark dark:text-slate-200">{row.medication}</td>
+                <td class="px-4 py-2.5 text-neutral-gray dark:text-slate-300">{row.instruction}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div class="mt-4 p-4 bg-accent-soft dark:bg-dark-surface rounded-lg border-l-4 border-accent">
+        <p class="text-sm font-semibold text-neutral-dark dark:text-slate-200">{content.medications.note}</p>
+      </div>
+    </section>
+
+    <!-- Ce qui se passe pendant le test -->
+    <section>
+      <h2 class="text-2xl font-bold text-neutral-dark dark:text-white border-b border-slate-200 dark:border-slate-700 pb-2 mb-4">
+        {content.during.title}
+      </h2>
+      <p class="font-semibold text-neutral-dark dark:text-slate-100">{content.during.body}</p>
+      <ul class="mt-2 space-y-1">
+        {content.during.items.map((item) => (
+          <li class="flex items-start space-x-2">
+            <span class="mt-2 w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0"></span>
+            <span class="text-neutral-gray dark:text-slate-300">{item}</span>
+          </li>
+        ))}
+      </ul>
+      <div class="mt-5 p-4 bg-neutral-light dark:bg-dark-surface rounded-lg border-l-4 border-primary">
+        <p class="text-sm font-medium text-neutral-dark dark:text-slate-200 leading-relaxed">{content.during.note}</p>
+      </div>
+    </section>
+
+  </div>
+</Page>

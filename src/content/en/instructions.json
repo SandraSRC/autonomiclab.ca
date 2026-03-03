@@ -1,0 +1,83 @@
+{
+  "hero": {
+    "title": "Patient Instructions",
+    "subtitle": "Autonomic Reflex Testing"
+  },
+  "what_is": {
+    "title": "What is autonomic testing?",
+    "body": "Autonomic testing evaluates how your autonomic nervous system is functioning. This system controls body functions that occur automatically including heart rate, blood pressure regulation and sweating.",
+    "tests_intro": "Standard autonomic reflex testing usually includes:",
+    "tests": [
+      "Tilt table test (passively changing from lying to upright position — durations vary)",
+      "Deep breathing test",
+      "Valsalva maneuver (blowing into a mouthpiece)",
+      "Sweat testing (QSART)"
+    ],
+    "duration": "The entire appointment lasts 2 to 3 hours including meeting with the Autonomic Neurologist."
+  },
+  "appointment": {
+    "title": "Appointment information",
+    "arrive": "Please arrive at least 15 minutes early to allow time for check-in, earlier if you need to get your JGH hospital card done prior to the appointment.",
+    "cancel": "If you need to cancel or reschedule your appointment, please contact us as soon as possible by calling the Neurophysiology department at 514-340-8222 extension 25353."
+  },
+  "prepare": {
+    "title": "How to prepare for your test",
+    "subsections": [
+      {
+        "subtitle": "The day before your test",
+        "items": [
+          "Drink plenty of water starting at least 24 hours before your appointment.",
+          "Shower the night before testing and do not apply creams or oils on the body."
+        ]
+      },
+      {
+        "subtitle": "Food and drink",
+        "items": [
+          "You may eat up to 1 hour before your test.",
+          "If you eat, choose light, easily digestible foods; avoid heavy, fatty, or fried foods.",
+          "You may drink water up until the time of the test, however keep in mind you may not have access to a bathroom for over 90 minutes during the testing."
+        ]
+      },
+      {
+        "subtitle": "Substances to avoid",
+        "subtitle_note": "For at least 8 hours before your test, please avoid:",
+        "items": [
+          "Caffeine (coffee, tea, cola, energy drinks, chocolate)",
+          "Tobacco products or nicotine (including patches or gum)"
+        ]
+      }
+    ]
+  },
+  "medications": {
+    "title": "Medications",
+    "body": "Certain medications can affect autonomic testing results.",
+    "intro_items": [
+      "In some cases, you may receive specific instructions regarding which medications to hold and for how long; if not, please follow the instructions in the table below.",
+      "Bring an up to date list of your medications to the appointment."
+    ],
+    "table": [
+      { "medication": "Midodrine", "instruction": "Do not take on the day of the test" },
+      { "medication": "Fludrocortisone (Florinef)", "instruction": "Stop 72 hours before the test" },
+      { "medication": "Blood pressure lowering medications", "instruction": "Stop 48 hours before the test" },
+      { "medication": "Beta blockers (e.g., metoprolol, propranolol, bisoprolol)", "instruction": "Stop 48 hours before the test" },
+      { "medication": "Stimulants (methylphenidates, amphetamines)", "instruction": "Stop 48 hours before the test" },
+      { "medication": "Decongestants or antihistamines (allergy)", "instruction": "Stop 48 hours before the test" },
+      { "medication": "Prostate and bladder medications", "instruction": "Stop 48 hours before the test" }
+    ],
+    "note": "If holding a medication causes significant concern, please contact the laboratory before your appointment. All medications can be resumed directly after the test — bring them with you."
+  },
+  "during": {
+    "title": "What happens during the test",
+    "body": "Testing is performed in a quiet exam room using specialized equipment. During the study:",
+    "items": [
+      "ECG electrodes will be placed on your chest.",
+      "A blood pressure monitor will be placed on your finger.",
+      "Nasal prongs will measure your respiration.",
+      "You will be asked to perform controlled breathing exercises.",
+      "You will blow into a mouthpiece for short periods.",
+      "You will be safely tilted from lying down to an upright position.",
+      "Sweat testing involves small sensors placed on the skin that may cause mild tingling."
+    ],
+    "note": "You will be closely monitored throughout the test. Staff can stop testing at any time if you feel unwell. After the testing is complete, you will meet with the Autonomic Neurologist for a consultation and to discuss the results."
+  }
+}

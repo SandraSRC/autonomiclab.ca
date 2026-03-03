@@ -1,0 +1,11 @@
+{
+  "hero": {
+    "title": "Formulaire de référence médecin",
+    "subtitle": "Pour les professionnels de la santé"
+  },
+  "content": {
+    "title": "Télécharger le formulaire de référence",
+    "description": "Pour référer un patient à notre laboratoire de tests autonomiques, veuillez télécharger et remplir le formulaire de référence ci-dessous. Notre équipe contactera le patient pour fixer un rendez-vous.",
+    "buttonLabel": "Télécharger le formulaire de référence (PDF)"
+  }
+}

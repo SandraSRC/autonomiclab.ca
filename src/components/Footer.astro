@@ -1,0 +1,70 @@
+---
+const { locale = "en" } = Astro.props;
+
+const navItems =
+	locale === "fr"
+		? [
+				{ label: "Accueil", href: "/fr/" },
+				{ label: "Instructions patient", href: "/fr/instructions" },
+				{ label: "Formulaire de référence", href: "/fr/formulaire" },
+				{ label: "FAQ", href: "/fr/faq" },
+			]
+		: [
+				{ label: "Home", href: "/" },
+				{ label: "Patient Instructions", href: "/instructions" },
+				{ label: "Referral Form", href: "/referral" },
+				{ label: "FAQ", href: "/faq" },
+			];
+---
+<footer class="bg-neutral-dark text-slate-300 py-12 mt-12">
+  <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+    <!-- Clinic info -->
+    <div>
+      <h3 class="text-white font-bold text-lg">Neurophysiology Department</h3>
+      <p class="mt-2 text-sm">
+        Jewish General Hospital<br />
+        3755 Chemin de la Côte-Sainte-Catherine<br />
+        Montreal, QC H3T 1E2<br />
+        {locale === 'fr' ? 'Télécopieur' : 'Fax'}: 514-340-7567
+      </p>
+    </div>
+
+    <!-- Quick links -->
+    <div>
+      <h3 class="text-white font-bold text-lg">
+        {locale === 'fr' ? 'Liens rapides' : 'Quick Links'}
+      </h3>
+      <ul class="mt-2 space-y-1">
+        {navItems.map((item) => (
+          <li>
+            <a href={item.href} class="text-sm hover:text-white transition">
+              {item.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <!-- For physicians -->
+    <div>
+      <h3 class="text-white font-bold text-lg">
+        {locale === 'fr' ? 'Pour les médecins' : 'For Physicians'}
+      </h3>
+      <p class="mt-2 text-sm">
+        {locale === 'fr'
+          ? 'Téléchargez notre formulaire de référence pour soumettre une demande de consultation.'
+          : 'Download our referral form to submit a consultation request.'}
+      </p>
+      <a
+        href={locale === 'fr' ? '/fr/formulaire' : '/referral'}
+        class="mt-3 inline-block text-sm text-primary hover:text-secondary transition"
+      >
+        {locale === 'fr' ? 'Formulaire de référence →' : 'Referral Form →'}
+      </a>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-4 mt-8 pt-8 border-t border-slate-700 text-center text-sm text-slate-500">
+    &copy; {new Date().getFullYear()} Neurophysiology Department, Jewish General Hospital
+  </div>
+</footer>

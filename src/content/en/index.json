@@ -1,0 +1,19 @@
+{
+  "hero": {
+    "title": "Autonomic Reflex Testing",
+    "subtitle": "Jewish General Hospital",
+    "description": "Comprehensive autonomic nervous system evaluation by specialized neurologists"
+  },
+  "about": {
+    "title": "What is Autonomic Testing?",
+    "body": "Autonomic testing evaluates how your autonomic nervous system is functioning. This system controls body functions that occur automatically including heart rate, blood pressure regulation and sweating.",
+    "tests_intro": "Standard autonomic reflex testing usually includes:",
+    "tests": [
+      "Tilt table test (passively changing from lying to upright position — durations vary)",
+      "Deep breathing test",
+      "Valsalva maneuver (blowing into a mouthpiece)",
+      "Sweat testing (QSART)"
+    ],
+    "duration": "The entire appointment lasts 2 to 3 hours including meeting with the Autonomic Neurologist."
+  }
+}

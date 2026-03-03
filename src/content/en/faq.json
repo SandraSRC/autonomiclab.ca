@@ -1,0 +1,36 @@
+{
+  "hero": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Answers to Common Questions"
+  },
+  "items": [
+    {
+      "question": "How long does autonomic testing take?",
+      "answer": "A typical autonomic testing session takes 2–3 hours. The exact duration depends on which tests are ordered by your physician."
+    },
+    {
+      "question": "Is autonomic testing painful?",
+      "answer": "Most autonomic tests are non-invasive and painless. The tilt table test may cause temporary dizziness or light-headedness, which is expected and monitored closely by our team."
+    },
+    {
+      "question": "Do I need to fast before testing?",
+      "answer": "Yes, you should avoid eating for 3 hours before your appointment. You may drink water. Avoid caffeine for 24 hours before testing."
+    },
+    {
+      "question": "Should I take my medications before testing?",
+      "answer": "In most cases, you should continue your regular medications. However, your referring physician may give you specific instructions. If unsure, contact us before your appointment."
+    },
+    {
+      "question": "How do I get my results?",
+      "answer": "Results are sent directly to your referring physician, who will discuss them with you at a follow-up appointment."
+    },
+    {
+      "question": "Is parking available at Jewish General Hospital?",
+      "answer": "Yes, paid parking is available at the hospital. We recommend using public transit when possible, as parking can be limited."
+    },
+    {
+      "question": "Is the referral form available in French?",
+      "answer": "Yes, our referral form is bilingual (English and French). The same form serves both languages."
+    }
+  ]
+}

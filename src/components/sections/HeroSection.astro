@@ -1,0 +1,18 @@
+---
+const { title, subtitle, description } = Astro.props;
+---
+<section class="bg-gradient-to-br from-primary to-secondary dark:from-dark-bg dark:to-dark-surface py-24 lg:py-32 text-white">
+  <div class="max-w-4xl mx-auto px-4 text-center hero-fade">
+    <h1 class="text-3xl lg:text-5xl font-bold tracking-tight">
+      {title}
+    </h1>
+    <p class="mt-4 text-xl lg:text-2xl font-light opacity-90">
+      {subtitle}
+    </p>
+    {description && (
+      <p class="mt-6 text-lg opacity-80 max-w-2xl mx-auto">
+        {description}
+      </p>
+    )}
+  </div>
+</section>

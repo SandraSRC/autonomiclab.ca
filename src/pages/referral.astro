@@ -1,0 +1,23 @@
+---
+import Page from "../layouts/Page.astro";
+import HeroSection from "../components/sections/HeroSection.astro";
+import ReferralSection from "../components/sections/ReferralSection.astro";
+import content from "../content/en/referral.json";
+---
+<Page
+  title="Physician Referral Form — Autonomic Testing Lab"
+  lang="en"
+  locale="en"
+  description="Download the physician referral form for the Autonomic Testing Lab at Jewish General Hospital."
+>
+  <HeroSection
+    title={content.hero.title}
+    subtitle={content.hero.subtitle}
+  />
+  <ReferralSection
+    title={content.content.title}
+    description={content.content.description}
+    buttonLabel={content.content.buttonLabel}
+    locale="en"
+  />
+</Page>

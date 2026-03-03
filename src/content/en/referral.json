@@ -1,0 +1,11 @@
+{
+  "hero": {
+    "title": "Physician Referral Form",
+    "subtitle": "For Healthcare Providers"
+  },
+  "content": {
+    "title": "Download the Referral Form",
+    "description": "To refer a patient to our Autonomic Testing Lab, please download and complete the referral form below. Our team will contact the patient to schedule an appointment.",
+    "buttonLabel": "Download Referral Form (PDF)"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "hero": {
+    "title": "Instructions pour les patients",
+    "subtitle": "Tests réflexes autonomiques"
+  },
+  "what_is": {
+    "title": "Qu'est-ce que les tests autonomiques?",
+    "body": "Les tests autonomiques évaluent le fonctionnement de votre système nerveux autonome. Ce système contrôle les fonctions corporelles qui se produisent automatiquement, notamment la fréquence cardiaque, la régulation de la pression artérielle et la transpiration.",
+    "tests_intro": "Les tests réflexes autonomiques standard comprennent habituellement:",
+    "tests": [
+      "Test de table basculante (passage passif de la position couchée à la position debout — durées variables)",
+      "Test de respiration profonde",
+      "Manœuvre de Valsalva (souffler dans un embout buccal)",
+      "Test de sudation (QSART)"
+    ],
+    "duration": "Le rendez-vous dure au total 2 à 3 heures, incluant la consultation avec le neurologue autonomique."
+  },
+  "appointment": {
+    "title": "Informations sur le rendez-vous",
+    "arrive": "Veuillez arriver au moins 15 minutes à l'avance pour permettre l'enregistrement, plus tôt si vous devez obtenir votre carte d'hôpital JGH avant le rendez-vous.",
+    "cancel": "Si vous devez annuler ou reporter votre rendez-vous, veuillez nous contacter dès que possible en appelant le département de neurophysiologie au 514-340-8222 poste 25353."
+  },
+  "prepare": {
+    "title": "Comment se préparer à votre test",
+    "subsections": [
+      {
+        "subtitle": "La veille de votre test",
+        "items": [
+          "Buvez beaucoup d'eau au moins 24 heures avant votre rendez-vous.",
+          "Douchez-vous la veille des tests et n'appliquez pas de crèmes ou d'huiles sur le corps."
+        ]
+      },
+      {
+        "subtitle": "Alimentation et boissons",
+        "items": [
+          "Vous pouvez manger jusqu'à 1 heure avant votre test.",
+          "Si vous mangez, choisissez des aliments légers et faciles à digérer; évitez les aliments lourds, gras ou frits.",
+          "Vous pouvez boire de l'eau jusqu'au moment du test, mais gardez à l'esprit que vous pourriez ne pas avoir accès à une salle de bain pendant plus de 90 minutes durant les tests."
+        ]
+      },
+      {
+        "subtitle": "Substances à éviter",
+        "subtitle_note": "Pendant au moins 8 heures avant votre test, veuillez éviter:",
+        "items": [
+          "La caféine (café, thé, cola, boissons énergisantes, chocolat)",
+          "Les produits du tabac ou la nicotine (y compris les timbres ou la gomme)"
+        ]
+      }
+    ]
+  },
+  "medications": {
+    "title": "Médicaments",
+    "body": "Certains médicaments peuvent affecter les résultats des tests autonomiques.",
+    "intro_items": [
+      "Dans certains cas, vous pourriez recevoir des instructions spécifiques concernant les médicaments à suspendre et pour combien de temps; sinon, veuillez suivre les instructions du tableau ci-dessous.",
+      "Apportez une liste à jour de vos médicaments au rendez-vous."
+    ],
+    "table": [
+      { "medication": "Midodrine", "instruction": "Ne pas prendre le jour du test" },
+      { "medication": "Fludrocortisone (Florinef)", "instruction": "Arrêter 72 heures avant le test" },
+      { "medication": "Médicaments contre l'hypertension", "instruction": "Arrêter 48 heures avant le test" },
+      { "medication": "Bêtabloquants (p. ex. métoprolol, propranolol, bisoprolol)", "instruction": "Arrêter 48 heures avant le test" },
+      { "medication": "Stimulants (méthylphénidates, amphétamines)", "instruction": "Arrêter 48 heures avant le test" },
+      { "medication": "Décongestionnants ou antihistaminiques (allergies)", "instruction": "Arrêter 48 heures avant le test" },
+      { "medication": "Médicaments pour la prostate et la vessie", "instruction": "Arrêter 48 heures avant le test" }
+    ],
+    "note": "Si la suspension d'un médicament vous préoccupe, veuillez contacter le laboratoire avant votre rendez-vous. Tous les médicaments peuvent être repris directement après le test — apportez-les avec vous."
+  },
+  "during": {
+    "title": "Ce qui se passe pendant le test",
+    "body": "Les tests sont effectués dans une salle d'examen calme avec des équipements spécialisés. Durant l'étude:",
+    "items": [
+      "Des électrodes ECG seront placées sur votre poitrine.",
+      "Un tensiomètre sera placé sur votre doigt.",
+      "Des lunettes nasales mesureront votre respiration.",
+      "On vous demandera d'effectuer des exercices de respiration contrôlée.",
+      "Vous soufflerez dans un embout buccal pendant de courtes périodes.",
+      "Vous serez incliné en toute sécurité de la position couchée à la position debout.",
+      "Le test de sudation implique de petits capteurs placés sur la peau qui peuvent causer de légères picotements."
+    ],
+    "note": "Vous serez étroitement surveillé tout au long du test. Le personnel peut arrêter les tests à tout moment si vous vous sentez mal. Une fois les tests terminés, vous rencontrerez le neurologue autonomique pour une consultation et pour discuter des résultats."
+  }
+}

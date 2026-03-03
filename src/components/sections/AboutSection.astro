@@ -1,0 +1,21 @@
+---
+const { intro, services, locale = "en" } = Astro.props;
+---
+<section class="py-16 lg:py-24 bg-neutral-light dark:bg-dark-surface">
+  <div class="max-w-7xl mx-auto px-4">
+    <h2 class="text-2xl lg:text-3xl font-bold text-neutral-dark dark:text-white text-center">
+      {locale === "fr" ? "Tests du système nerveux autonome" : "Autonomic Nervous System Testing"}
+    </h2>
+    <p class="mt-6 text-neutral-gray dark:text-slate-300 text-center max-w-3xl mx-auto leading-relaxed">
+      {intro}
+    </p>
+    <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      {services.map((service) => (
+        <div class="bg-white dark:bg-dark-bg rounded-xl p-6 shadow-sm border border-slate-100 dark:border-slate-700">
+          <div class="w-10 h-1 bg-primary rounded mb-4"></div>
+          <p class="text-neutral-dark dark:text-slate-200 font-medium">{service}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

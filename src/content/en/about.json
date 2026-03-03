@@ -1,0 +1,29 @@
+{
+  "hero": {
+    "title": "What is Autonomic Testing?",
+    "subtitle": "Understanding Your Autonomic Nervous System"
+  },
+  "content": {
+    "intro": "The autonomic nervous system (ANS) controls many of the body's involuntary functions, including heart rate, blood pressure, digestion, and temperature regulation. Autonomic testing evaluates how well this system is functioning.",
+    "services": [
+      "Tilt table test (TTT) — assesses blood pressure and heart rate response to position changes",
+      "Heart rate variability (HRV) — measures beat-to-beat changes in heart rate",
+      "Quantitative sudomotor axon reflex test (QSART) — evaluates sweat gland function",
+      "Thermoregulatory sweat test (TST) — maps areas of abnormal sweating",
+      "Valsalva maneuver — tests cardiovascular and autonomic reflex responses",
+      "Deep breathing test — assesses heart rate variation with breathing"
+    ]
+  },
+  "conditions": {
+    "title": "Conditions We Evaluate",
+    "items": [
+      "Orthostatic hypotension",
+      "Postural orthostatic tachycardia syndrome (POTS)",
+      "Vasovagal syncope",
+      "Diabetic autonomic neuropathy",
+      "Parkinson's disease and related disorders",
+      "Small fiber neuropathy",
+      "Hyperhidrosis and anhidrosis"
+    ]
+  }
+}

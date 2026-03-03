@@ -1,0 +1,23 @@
+---
+import Page from "../../layouts/Page.astro";
+import HeroSection from "../../components/sections/HeroSection.astro";
+import ReferralSection from "../../components/sections/ReferralSection.astro";
+import content from "../../content/fr/referral.json";
+---
+<Page
+  title="Formulaire de référence — Laboratoire de tests autonomiques"
+  lang="fr"
+  locale="fr"
+  description="Téléchargez le formulaire de référence médecin pour le Laboratoire de tests autonomiques."
+>
+  <HeroSection
+    title={content.hero.title}
+    subtitle={content.hero.subtitle}
+  />
+  <ReferralSection
+    title={content.content.title}
+    description={content.content.description}
+    buttonLabel={content.content.buttonLabel}
+    locale="fr"
+  />
+</Page>

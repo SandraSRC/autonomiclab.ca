@@ -1,0 +1,18 @@
+---
+import Page from "../layouts/Page.astro";
+import HeroSection from "../components/sections/HeroSection.astro";
+import FAQSection from "../components/sections/FAQSection.astro";
+import content from "../content/en/faq.json";
+---
+<Page
+  title="FAQ — Autonomic Testing Lab"
+  lang="en"
+  locale="en"
+  description="Frequently asked questions about autonomic testing at Jewish General Hospital."
+>
+  <HeroSection
+    title={content.hero.title}
+    subtitle={content.hero.subtitle}
+  />
+  <FAQSection items={content.items} locale="en" />
+</Page>

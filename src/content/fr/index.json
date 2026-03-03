@@ -1,0 +1,19 @@
+{
+  "hero": {
+    "title": "Tests réflexes autonomiques",
+    "subtitle": "Hôpital général juif",
+    "description": "Évaluation complète du système nerveux autonome par des neurologues spécialisés"
+  },
+  "about": {
+    "title": "Qu'est-ce que les tests autonomiques?",
+    "body": "Les tests autonomiques évaluent le fonctionnement de votre système nerveux autonome. Ce système contrôle les fonctions corporelles qui se produisent automatiquement, notamment la fréquence cardiaque, la régulation de la pression artérielle et la transpiration.",
+    "tests_intro": "Les tests réflexes autonomiques standard comprennent habituellement:",
+    "tests": [
+      "Test de table basculante (passage passif de la position couchée à la position debout — durées variables)",
+      "Test de respiration profonde",
+      "Manœuvre de Valsalva (souffler dans un embout buccal)",
+      "Test de sudation (QSART)"
+    ],
+    "duration": "Le rendez-vous dure au total 2 à 3 heures, incluant la consultation avec le neurologue autonomique."
+  }
+}

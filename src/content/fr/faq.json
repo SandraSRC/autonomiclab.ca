@@ -1,0 +1,36 @@
+{
+  "hero": {
+    "title": "Foire aux questions",
+    "subtitle": "Réponses aux questions courantes"
+  },
+  "items": [
+    {
+      "question": "Combien de temps durent les tests autonomiques?",
+      "answer": "Une séance de tests autonomiques typique dure 2 à 3 heures. La durée exacte dépend des tests demandés par votre médecin."
+    },
+    {
+      "question": "Les tests autonomiques sont-ils douloureux?",
+      "answer": "La plupart des tests autonomiques sont non invasifs et indolores. Le test de table basculante peut provoquer des étourdissements ou des vertiges temporaires, ce qui est attendu et étroitement surveillé par notre équipe."
+    },
+    {
+      "question": "Dois-je jeûner avant les tests?",
+      "answer": "Oui, vous devriez éviter de manger pendant 3 heures avant votre rendez-vous. Vous pouvez boire de l'eau. Évitez la caféine pendant 24 heures avant les tests."
+    },
+    {
+      "question": "Dois-je prendre mes médicaments avant les tests?",
+      "answer": "Dans la plupart des cas, vous devriez continuer vos médicaments habituels. Cependant, votre médecin référent peut vous donner des instructions spécifiques. En cas de doute, contactez-nous avant votre rendez-vous."
+    },
+    {
+      "question": "Comment vais-je recevoir mes résultats?",
+      "answer": "Les résultats sont envoyés directement à votre médecin référent, qui les discutera avec vous lors d'un rendez-vous de suivi."
+    },
+    {
+      "question": "Y a-t-il un stationnement à l'Hôpital général juif?",
+      "answer": "Oui, un stationnement payant est disponible à l'hôpital. Nous recommandons d'utiliser les transports en commun lorsque possible, car le stationnement peut être limité."
+    },
+    {
+      "question": "Le formulaire de référence est-il disponible en français?",
+      "answer": "Oui, notre formulaire de référence est bilingue (anglais et français). Le même formulaire sert les deux langues."
+    }
+  ]
+}

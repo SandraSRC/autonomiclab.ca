@@ -1,0 +1,39 @@
+{
+  "name": "autonomiclab.ca",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Autonomic Testing Lab website",
+  "main": "index.js",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "keywords": [],
+  "author": "Luke Anderson-Trocmé",
+  "license": "ISC",
+  "dependencies": {
+    "@astrojs/react": "4.2.7",
+    "@astrojs/sitemap": "^3.7.0",
+    "@astrojs/tailwind": "6.0.2",
+    "@radix-ui/react-dialog": "1.1.14",
+    "@radix-ui/react-icons": "1.3.2",
+    "astro": "5.7.14",
+    "lucide-react": "0.511.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "vite": "6.3.5"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@fontsource-variable/montserrat": "5.2.5",
+    "@types/react": "19.1.5",
+    "@types/react-dom": "19.1.5",
+    "autoprefixer": "10.4.21",
+    "csstype": "3.1.3",
+    "postcss": "8.5.3",
+    "tailwindcss": "3.3.3",
+    "typescript": "5.8.3"
+  }
+}
