@@ -5,15 +5,15 @@
     "description": "Évaluation complète du système nerveux autonome par des neurologues spécialisés"
   },
   "about": {
-    "title": "Qu'est-ce que les tests autonomiques?",
-    "body": "Les tests autonomiques évaluent le fonctionnement de votre système nerveux autonome. Ce système contrôle les fonctions corporelles qui se produisent automatiquement, notamment la fréquence cardiaque, la régulation de la pression artérielle et la transpiration.",
-    "tests_intro": "Les tests réflexes autonomiques standard comprennent habituellement:",
+    "title": "Qu'est-ce que les examens neurovégétatifs?",
+    "body": "Ce test évalue le fonctionnement de votre système nerveux autonome/neurovégétatif. Ce système contrôle les fonctions automatiques comme la fréquence cardiaque, la régulation de la pression artérielle et la transpiration.",
+    "tests_intro": "Les tests standardisés des réflexes neurovégétatifs comprennent habituellement :",
     "tests": [
-      "Test de table basculante (passage passif de la position couchée à la position debout — durées variables)",
+      "Table basculante (passage passif de la position couchée à debout - durée variable)",
       "Test de respiration profonde",
       "Manœuvre de Valsalva (souffler dans un embout buccal)",
       "Test de sudation (QSART)"
     ],
-    "duration": "Le rendez-vous dure au total 2 à 3 heures, incluant la consultation avec le neurologue autonomique."
+    "duration": "Le rendez-vous complet dure de 2 à 3 heures, incluant la rencontre avec la neurologue spécialisée en troubles autonomes."
   }
 }

@@ -17,8 +17,10 @@
   },
   "appointment": {
     "title": "Appointment information",
-    "arrive": "Please arrive at least 15 minutes early to allow time for check-in, earlier if you need to get your JGH hospital card done prior to the appointment.",
-    "cancel": "If you need to cancel or reschedule your appointment, please contact us as soon as possible by calling the Neurophysiology department at 514-340-8222 extension 25353."
+    "paragraphs": [
+      "Please arrive at least 15 minutes early to allow time for check-in, earlier if you need to obtain your JGH hospital card prior to the appointment. We are located in the Department of Neurophysiology, Pavilion E, room E-221. Find detailed instructions on getting here below.",
+      "If you need to cancel or reschedule your appointment, please contact us as soon as possible by calling the Neurophysiology Department at 514-340-8222, extension 25353. If you develop a significant cold, flu, or fever, please call us to reschedule your appointment. Due to the high demand and long waitlist for autonomic testing, missed appointments that are not cancelled in advance will unfortunately not be rescheduled."
+    ]
   },
   "prepare": {
     "title": "How to prepare for your test",
@@ -26,24 +28,22 @@
       {
         "subtitle": "The day before your test",
         "items": [
-          "Drink plenty of water starting at least 24 hours before your appointment.",
+          "Stay well hydrated the day before your appointment.",
           "Shower the night before testing and do not apply creams or oils on the body."
         ]
       },
       {
         "subtitle": "Food and drink",
         "items": [
-          "You may eat up to 1 hour before your test.",
-          "If you eat, choose light, easily digestible foods; avoid heavy, fatty, or fried foods.",
+          "You may eat a light meal up to 1 hour before your test (avoid heavy, fatty, or fried foods).",
           "You may drink water up until the time of the test, however keep in mind you may not have access to a bathroom for over 90 minutes during the testing."
         ]
       },
       {
         "subtitle": "Substances to avoid",
-        "subtitle_note": "For at least 8 hours before your test, please avoid:",
         "items": [
-          "Caffeine (coffee, tea, cola, energy drinks, chocolate)",
-          "Tobacco products or nicotine (including patches or gum)"
+          "Caffeine (coffee, tea, cola, energy drinks, chocolate) for at least 8 hours prior to the test.",
+          "Tobacco/nicotine products and alcohol for 24 hours prior to the test."
         ]
       }
     ]
@@ -52,19 +52,19 @@
     "title": "Medications",
     "body": "Certain medications can affect autonomic testing results.",
     "intro_items": [
-      "In some cases, you may receive specific instructions regarding which medications to hold and for how long; if not, please follow the instructions in the table below.",
-      "Bring an up to date list of your medications to the appointment."
+      "You may receive specific instructions regarding which medications to hold and for how long; if not, please follow the instructions in the table below.",
+      "Bring an up-to-date list of your medications to the appointment."
     ],
     "table": [
       { "medication": "Midodrine", "instruction": "Do not take on the day of the test" },
       { "medication": "Fludrocortisone (Florinef)", "instruction": "Stop 72 hours before the test" },
       { "medication": "Blood pressure lowering medications", "instruction": "Stop 48 hours before the test" },
-      { "medication": "Beta blockers (e.g., metoprolol, propranolol, bisoprolol)", "instruction": "Stop 48 hours before the test" },
-      { "medication": "Stimulants (methylphenidates, amphetamines)", "instruction": "Stop 48 hours before the test" },
+      { "medication": "Beta blockers (e.g. metoprolol, propranolol, bisoprolol)", "instruction": "Stop 48 hours before the test" },
+      { "medication": "Stimulants (methylphenidate, amphetamine)", "instruction": "Stop 48 hours before the test" },
       { "medication": "Decongestants or antihistamines (allergy)", "instruction": "Stop 48 hours before the test" },
       { "medication": "Prostate and bladder medications", "instruction": "Stop 48 hours before the test" }
     ],
-    "note": "If holding a medication causes significant concern, please contact the laboratory before your appointment. All medications can be resumed directly after the test — bring them with you."
+    "note": "If holding a medication causes significant concern, please contact the laboratory before your appointment. You may resume your medications directly after the test, so please bring them with you."
   },
   "during": {
     "title": "What happens during the test",
@@ -79,5 +79,39 @@
       "Sweat testing involves small sensors placed on the skin that may cause mild tingling."
     ],
     "note": "You will be closely monitored throughout the test. Staff can stop testing at any time if you feel unwell. After the testing is complete, you will meet with the Autonomic Neurologist for a consultation and to discuss the results."
+  },
+  "getting_here": {
+    "title": "Getting to the JGH Autonomic Lab",
+    "subsections": [
+      {
+        "subtitle": "Parking",
+        "items": [
+          "Allow 30 minutes for parking, especially in the winter.",
+          "There is a drop-off area at the Légaré entrance (5767 Légaré Street, Montreal, H3S 1X9).",
+          "The entrance for indoor parking is on Bourret street, accessed via Légaré street.",
+          "There is also an outdoor parking lot on Côte-des-Neiges street (next to pavilion H, at the other end of the hospital).",
+          "Street parking may be available nearby. Please pay attention to time and day restrictions. Parking meters around the hospital are typically limited to 2 hours."
+        ]
+      },
+      {
+        "subtitle": "At the hospital",
+        "items": [
+          "When you enter by the 5767 Légaré entrance, you are in pavilion K (level S1) — take the large corridor on your right to reach pavilion E (adjacent to pavilion K).",
+          "If you enter via the indoor parking lot (basement of pavilion K), take the elevator to level S1 then follow signs to pavilion E."
+        ]
+      },
+      {
+        "subtitle": "If you do not already have a JGH hospital card",
+        "items": [
+          "In pavilion E (level S1), there is an office where hospital cards are issued (room E0014)."
+        ]
+      },
+      {
+        "subtitle": "Getting to the Autonomic Lab",
+        "items": [
+          "After you have your hospital card, take the elevator in pavilion E to the 2nd floor. Turn right when you exit the elevator — room E-221 (Neurophysiology Department) is the first door on your left. Please register at the department reception desk."
+        ]
+      }
+    ]
   }
 }

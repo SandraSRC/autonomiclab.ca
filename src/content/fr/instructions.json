@@ -1,83 +1,117 @@
 {
   "hero": {
     "title": "Instructions pour les patients",
-    "subtitle": "Tests réflexes autonomiques"
+    "subtitle": "Laboratoire des réflexes neurovégétatifs"
   },
   "what_is": {
-    "title": "Qu'est-ce que les tests autonomiques?",
-    "body": "Les tests autonomiques évaluent le fonctionnement de votre système nerveux autonome. Ce système contrôle les fonctions corporelles qui se produisent automatiquement, notamment la fréquence cardiaque, la régulation de la pression artérielle et la transpiration.",
-    "tests_intro": "Les tests réflexes autonomiques standard comprennent habituellement:",
+    "title": "Qu'est-ce que les examens neurovégétatifs?",
+    "body": "Ce test évalue le fonctionnement de votre système nerveux autonome/neurovégétatif. Ce système contrôle les fonctions automatiques comme la fréquence cardiaque, la régulation de la pression artérielle et la transpiration.",
+    "tests_intro": "Les tests standardisés des réflexes neurovégétatifs comprennent habituellement :",
     "tests": [
-      "Test de table basculante (passage passif de la position couchée à la position debout — durées variables)",
+      "Table basculante (passage passif de la position couchée à debout - durée variable)",
       "Test de respiration profonde",
       "Manœuvre de Valsalva (souffler dans un embout buccal)",
       "Test de sudation (QSART)"
     ],
-    "duration": "Le rendez-vous dure au total 2 à 3 heures, incluant la consultation avec le neurologue autonomique."
+    "duration": "Le rendez-vous complet dure de 2 à 3 heures, incluant la rencontre avec la neurologue spécialisée en troubles autonomes."
   },
   "appointment": {
     "title": "Informations sur le rendez-vous",
-    "arrive": "Veuillez arriver au moins 15 minutes à l'avance pour permettre l'enregistrement, plus tôt si vous devez obtenir votre carte d'hôpital JGH avant le rendez-vous.",
-    "cancel": "Si vous devez annuler ou reporter votre rendez-vous, veuillez nous contacter dès que possible en appelant le département de neurophysiologie au 514-340-8222 poste 25353."
+    "paragraphs": [
+      "Veuillez vous présenter au moins 15 minutes à l'avance et prévoyez d'arriver encore plus tôt si vous devez obtenir votre carte d'hôpital de l'HGJ avant votre rendez-vous. Nous sommes situés au Département de Neurophysiologie, Pavillon E, salle E-221. Vous trouverez ci-dessous des instructions détaillées pour vous rendre à notre clinique.",
+      "Si vous devez annuler ou reporter votre rendez-vous, veuillez communiquer avec nous dès que possible en appelant le Département de neurophysiologie au 514-340-8222, poste 25353. Si vous avez un rhume important, une grippe ou de la fièvre, veuillez nous appeler afin de reporter votre rendez-vous. En raison de la forte demande et de la longue liste d'attente pour les tests neurovégétatifs, les rendez-vous manqués qui n'ont pas été annulés à l'avance ne pourront malheureusement pas être reportés."
+    ]
   },
   "prepare": {
-    "title": "Comment se préparer à votre test",
+    "title": "Comment vous préparer pour votre test",
     "subsections": [
       {
-        "subtitle": "La veille de votre test",
+        "subtitle": "La veille du test",
         "items": [
-          "Buvez beaucoup d'eau au moins 24 heures avant votre rendez-vous.",
-          "Douchez-vous la veille des tests et n'appliquez pas de crèmes ou d'huiles sur le corps."
+          "Veillez à bien vous hydrater la veille de votre rendez-vous.",
+          "Prenez une douche la veille et n'appliquez pas de crèmes ou d'huiles sur le corps."
         ]
       },
       {
         "subtitle": "Alimentation et boissons",
         "items": [
-          "Vous pouvez manger jusqu'à 1 heure avant votre test.",
-          "Si vous mangez, choisissez des aliments légers et faciles à digérer; évitez les aliments lourds, gras ou frits.",
-          "Vous pouvez boire de l'eau jusqu'au moment du test, mais gardez à l'esprit que vous pourriez ne pas avoir accès à une salle de bain pendant plus de 90 minutes durant les tests."
+          "Vous pouvez prendre un repas léger jusqu'à 1 heure avant le test (évitez les aliments lourds ou gras).",
+          "Vous pouvez boire de l'eau jusqu'au moment du test; toutefois, gardez à l'esprit que vous pourriez ne pas avoir accès à une salle de bain pendant plus de 90 minutes durant l'examen."
         ]
       },
       {
         "subtitle": "Substances à éviter",
-        "subtitle_note": "Pendant au moins 8 heures avant votre test, veuillez éviter:",
         "items": [
-          "La caféine (café, thé, cola, boissons énergisantes, chocolat)",
-          "Les produits du tabac ou la nicotine (y compris les timbres ou la gomme)"
+          "La caféine (café, thé, cola, boissons énergisantes, chocolat) pendant au moins 8 heures avant le test.",
+          "Les produits contenant du tabac/de la nicotine ainsi que l'alcool pendant 24 heures avant le test."
         ]
       }
     ]
   },
   "medications": {
     "title": "Médicaments",
-    "body": "Certains médicaments peuvent affecter les résultats des tests autonomiques.",
+    "body": "Certains médicaments peuvent influencer les résultats des examens.",
     "intro_items": [
-      "Dans certains cas, vous pourriez recevoir des instructions spécifiques concernant les médicaments à suspendre et pour combien de temps; sinon, veuillez suivre les instructions du tableau ci-dessous.",
-      "Apportez une liste à jour de vos médicaments au rendez-vous."
+      "Vous pourriez recevoir des instructions spécifiques concernant les médicaments à suspendre et la durée; sinon, veuillez suivre les instructions du tableau ci-dessous.",
+      "Apportez une liste à jour de vos médicaments à votre rendez-vous."
     ],
     "table": [
       { "medication": "Midodrine", "instruction": "Ne pas prendre le jour du test" },
-      { "medication": "Fludrocortisone (Florinef)", "instruction": "Arrêter 72 heures avant le test" },
-      { "medication": "Médicaments contre l'hypertension", "instruction": "Arrêter 48 heures avant le test" },
-      { "medication": "Bêtabloquants (p. ex. métoprolol, propranolol, bisoprolol)", "instruction": "Arrêter 48 heures avant le test" },
-      { "medication": "Stimulants (méthylphénidates, amphétamines)", "instruction": "Arrêter 48 heures avant le test" },
-      { "medication": "Décongestionnants ou antihistaminiques (allergies)", "instruction": "Arrêter 48 heures avant le test" },
-      { "medication": "Médicaments pour la prostate et la vessie", "instruction": "Arrêter 48 heures avant le test" }
+      { "medication": "Fludrocortisone (Florinef)", "instruction": "Cesser 72 heures avant le test" },
+      { "medication": "Médicaments antihypertenseurs", "instruction": "Cesser 48 heures avant le test" },
+      { "medication": "Bêtabloquants (ex. métoprolol, propranolol, bisoprolol)", "instruction": "Cesser 48 heures avant le test" },
+      { "medication": "Stimulants (méthylphénidate, amphétamines)", "instruction": "Cesser 48 heures avant le test" },
+      { "medication": "Décongestionnants ou antihistaminiques (allergies)", "instruction": "Cesser 48 heures avant le test" },
+      { "medication": "Médicaments pour la prostate et la vessie", "instruction": "Cesser 48 heures avant le test" }
     ],
-    "note": "Si la suspension d'un médicament vous préoccupe, veuillez contacter le laboratoire avant votre rendez-vous. Tous les médicaments peuvent être repris directement après le test — apportez-les avec vous."
+    "note": "Si l'arrêt d'un médicament vous cause des inquiétudes importantes, veuillez contacter le laboratoire avant votre rendez-vous. Vous pourrez reprendre vos médicaments immédiatement après le test; veuillez donc les apporter avec vous."
   },
   "during": {
-    "title": "Ce qui se passe pendant le test",
-    "body": "Les tests sont effectués dans une salle d'examen calme avec des équipements spécialisés. Durant l'étude:",
+    "title": "Ce qui se passe pendant l'examen",
+    "body": "Les tests sont effectués dans une salle calme à l'aide d'équipements spécialisés. Pendant l'examen :",
     "items": [
-      "Des électrodes ECG seront placées sur votre poitrine.",
-      "Un tensiomètre sera placé sur votre doigt.",
-      "Des lunettes nasales mesureront votre respiration.",
+      "Des électrodes d'ECG seront placées sur votre poitrine.",
+      "Un appareil de mesure de la pression artérielle sera placé sur votre doigt.",
+      "Des lunettes nasales permettent de mesurer votre respiration.",
       "On vous demandera d'effectuer des exercices de respiration contrôlée.",
-      "Vous soufflerez dans un embout buccal pendant de courtes périodes.",
-      "Vous serez incliné en toute sécurité de la position couchée à la position debout.",
-      "Le test de sudation implique de petits capteurs placés sur la peau qui peuvent causer de légères picotements."
+      "Vous devrez souffler dans un embout buccal pendant de courtes périodes.",
+      "Vous serez basculé en toute sécurité de la position couchée à la position debout à l'aide d'une table basculante.",
+      "Le test de sudation consiste à placer de petits capteurs sur la peau, ce qui peut provoquer de légers picotements."
     ],
-    "note": "Vous serez étroitement surveillé tout au long du test. Le personnel peut arrêter les tests à tout moment si vous vous sentez mal. Une fois les tests terminés, vous rencontrerez le neurologue autonomique pour une consultation et pour discuter des résultats."
+    "note": "Vous serez étroitement surveillé tout au long de l'examen. Le personnel peut interrompre les tests à tout moment si vous vous sentez mal. Une fois les tests terminés, vous rencontrerez la neurologue spécialisée en troubles du système nerveux autonome pour une consultation et pour discuter des résultats."
+  },
+  "getting_here": {
+    "title": "Se rendre au laboratoire autonome de l'Hôpital général juif",
+    "subsections": [
+      {
+        "subtitle": "Stationnement",
+        "items": [
+          "Prévoyez 30 minutes pour le stationnement, particulièrement en hiver.",
+          "Une zone de débarcadère est située à l'entrée Légaré (5767 rue Légaré, Montréal, H3S 1X9).",
+          "L'entrée du stationnement intérieur se trouve sur la rue Bourret, accessible par la rue Légaré.",
+          "Un stationnement extérieur est également disponible sur le chemin de la Côte-des-Neiges (à côté du pavillon H, à l'autre extrémité de l'hôpital).",
+          "Le stationnement sur rue peut être disponible à proximité. Veuillez prêter attention aux restrictions de jour et d'heure. Les parcomètres autour de l'hôpital sont généralement limités à 2 heures."
+        ]
+      },
+      {
+        "subtitle": "À l'hôpital",
+        "items": [
+          "Si vous entrez par l'entrée 5767 rue Légaré, vous êtes dans le pavillon K (niveau S1) et devez emprunter le grand corridor à votre droite qui vous mènera au pavillon E (adjacent au pavillon K).",
+          "Si vous entrez par le stationnement intérieur (sous-sol du pavillon K), prenez l'ascenseur jusqu'au niveau S1 puis suivez les indications pour vous rendre au pavillon E."
+        ]
+      },
+      {
+        "subtitle": "Si vous n'avez pas déjà une carte d'hôpital du JGH",
+        "items": [
+          "Au pavillon E (niveau S1), un bureau émet les cartes d'hôpital (salle E0014)."
+        ]
+      },
+      {
+        "subtitle": "Pour vous rendre au laboratoire autonome",
+        "items": [
+          "Une fois votre carte obtenue, prenez l'ascenseur du pavillon E jusqu'au 2e étage, tournez à droite en sortant de l'ascenseur. La salle E-221 (Département de Neurophysiologie) est la première porte à gauche. Veuillez vous enregistrer à la réception du département."
+        ]
+      }
+    ]
   }
 }

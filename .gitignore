@@ -3,6 +3,9 @@
 /dist
 .DS_Store
 src/.DS_Store
-latex/*.aux
-latex/*.log
-latex/*.out
+
+# Working/source files not needed to build the site
+latex/
+IMPLEMENTATION_PLAN.md
+*.pdf
+!/public/pdfs/*.pdf

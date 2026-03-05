@@ -13,6 +13,18 @@ import content from "../content/en/instructions.json";
 
   <div class="max-w-3xl mx-auto px-4 py-12 lg:py-20 space-y-12">
 
+    <!-- Appointment information -->
+    <section>
+      <h2 class="text-2xl font-bold text-neutral-dark dark:text-white border-b border-slate-200 dark:border-slate-700 pb-2 mb-4">
+        {content.appointment.title}
+      </h2>
+      <div class="space-y-3">
+        {content.appointment.paragraphs.map((p) => (
+          <p class="text-neutral-gray dark:text-slate-300 leading-relaxed">{p}</p>
+        ))}
+      </div>
+    </section>
+
     <!-- How to prepare -->
     <section>
       <h2 class="text-2xl font-bold text-neutral-dark dark:text-white border-b border-slate-200 dark:border-slate-700 pb-2 mb-4">
@@ -21,10 +33,7 @@ import content from "../content/en/instructions.json";
       <div class="space-y-5">
         {content.prepare.subsections.map((sub) => (
           <div>
-            <p class="font-semibold text-neutral-dark dark:text-slate-100">
-              {sub.subtitle}{sub.subtitle_note ? ` — ` : ""}
-              {sub.subtitle_note && <span class="font-normal text-primary">{sub.subtitle_note}</span>}
-            </p>
+            <p class="font-semibold text-neutral-dark dark:text-slate-100">{sub.subtitle}</p>
             <ul class="mt-2 space-y-1">
               {sub.items.map((item) => (
                 <li class="flex items-start space-x-2">
@@ -91,6 +100,28 @@ import content from "../content/en/instructions.json";
       </ul>
       <div class="mt-5 p-4 bg-neutral-light dark:bg-dark-surface rounded-lg border-l-4 border-primary">
         <p class="text-sm font-medium text-neutral-dark dark:text-slate-200 leading-relaxed">{content.during.note}</p>
+      </div>
+    </section>
+
+    <!-- Getting to the lab -->
+    <section>
+      <h2 class="text-2xl font-bold text-neutral-dark dark:text-white border-b border-slate-200 dark:border-slate-700 pb-2 mb-4">
+        {content.getting_here.title}
+      </h2>
+      <div class="space-y-5">
+        {content.getting_here.subsections.map((sub) => (
+          <div>
+            <p class="font-semibold text-neutral-dark dark:text-slate-100">{sub.subtitle}</p>
+            <ul class="mt-2 space-y-1">
+              {sub.items.map((item) => (
+                <li class="flex items-start space-x-2">
+                  <span class="mt-2 w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0"></span>
+                  <span class="text-neutral-gray dark:text-slate-300">{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </div>
     </section>
 
