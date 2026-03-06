@@ -3,6 +3,13 @@
     "title": "Formulaire de référence médecin",
     "subtitle": "Pour les professionnels de la santé"
   },
+  "cover_letter": {
+    "paragraphs": [
+      "Nous vous remercions pour votre référence et pour la confiance que vous accordez à notre Clinique autonomique de l'Hôpital Général Juif. En raison d'une augmentation marquée du nombre de références, tant pour les consultations autonomiques que pour les examens diagnostiques, un triage rigoureux est essentiel afin d'assurer un accès équitable aux soins spécialisés.",
+      "Nous vous prions de remplir le formulaire aussi précisément que possible. S.v.p. éviter des termes non spécifiques tels que « dysautonomie » et « symptômes POTS » — décrivez plutôt les symptômes spécifiques, les antécédents cliniques, les signes vitaux orthostatiques et les investigations pertinentes. Des informations incomplètes peuvent limiter notre capacité à déterminer l'urgence et l'orientation appropriée, entraînant des délais ou, dans certains cas, le retour de la référence sans rendez-vous.",
+      "Veuillez noter que notre service est consultatif : bien que certains cas nécessitent un suivi avec nous, dans la majorité il incombe au médecin référent et/ou au médecin de famille de mettre en œuvre les recommandations et d'assurer le suivi continu."
+    ]
+  },
   "content": {
     "title": "Télécharger le formulaire de référence",
     "description": "Pour référer un patient à notre Clinique autonomique, veuillez télécharger et remplir le formulaire de référence ci-dessous. Veuillez le compléter aussi précisément que possible — incluez les antécédents, symptômes, signes vitaux orthostatiques et résultats d'investigations pertinentes. Notre équipe contactera le patient pour fixer un rendez-vous.",

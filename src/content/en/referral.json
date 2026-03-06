@@ -3,6 +3,13 @@
     "title": "Physician Referral Form",
     "subtitle": "For Healthcare Providers"
   },
+  "cover_letter": {
+    "paragraphs": [
+      "Thank you for your referral and for the confidence you place in our Autonomic Clinic at the Jewish General Hospital. Due to a substantial increase in referrals for both autonomic consultations and testing, careful triage is essential to ensure fair and timely access to specialized care.",
+      "Please complete the form as thoroughly as possible. Avoid non-specific terms such as \"dysautonomia\" or \"POTS symptoms\" — instead, describe the specific symptoms, clinical history, orthostatic vitals, and relevant investigations. Incomplete information may limit our ability to determine urgency and appropriate disposition, potentially resulting in delays or, in some cases, the return of the referral without an appointment.",
+      "Please note that our service is consultative. While some cases require follow-up with our clinic, in most cases the referring provider and/or family physician is responsible for implementing recommendations and ongoing follow-up."
+    ]
+  },
   "content": {
     "title": "Download the Referral Form",
     "description": "To refer a patient to our Autonomic Clinic, please download and complete the referral form below. Please complete the form as thoroughly as possible — include history, symptoms, orthostatic vitals, and relevant investigations. Our team will contact the patient to schedule an appointment.",

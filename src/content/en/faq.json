@@ -6,27 +6,39 @@
   "items": [
     {
       "question": "How long does autonomic testing take?",
-      "answer": "A typical autonomic testing session takes 2–3 hours. The exact duration depends on which tests are ordered by your physician."
+      "answer": "A typical autonomic testing session takes 2–3 hours, including time with the Autonomic Neurologist."
     },
     {
       "question": "Is autonomic testing painful?",
-      "answer": "Most autonomic tests are non-invasive and painless. The tilt table test may cause temporary dizziness or light-headedness, which is expected and monitored closely by our team."
+      "answer": "Most autonomic tests are non-invasive and painless. The tilt table test may cause temporary dizziness or light-headedness, which is expected and closely monitored. The sweat test (QSART) involves small sensors placed on the skin that may cause mild tingling or brief stinging at the sites, but the discomfort is very mild."
+    },
+    {
+      "question": "How long is the waitlist for testing?",
+      "answer": "Wait times vary. Some patients are seen directly in the lab for testing, while many are first seen in clinic to assess whether autonomic testing is needed. Your referring physician will receive more specific information at the time of triage."
     },
     {
       "question": "Do I need to fast before testing?",
-      "answer": "Yes, you should avoid eating for 3 hours before your appointment. You may drink water. Avoid caffeine for 24 hours before testing."
+      "answer": "You may eat a light meal up to 1 hour before your test (avoid heavy, fatty, or fried foods). You may drink water up until the time of the test. Please also avoid caffeine for at least 8 hours before testing, and tobacco/nicotine products and alcohol for 24 hours before. See the Patient Instructions page for the full preparation guide."
     },
     {
       "question": "Should I take my medications before testing?",
-      "answer": "In most cases, you should continue your regular medications. However, your referring physician may give you specific instructions. If unsure, contact us before your appointment."
+      "answer": "Certain medications must be held before testing. You may receive specific instructions when your appointment is booked — if not, please refer to the medication hold-time table on the Patient Instructions page. If stopping a medication causes you concern, contact us before your appointment."
     },
     {
       "question": "How do I get my results?",
-      "answer": "Results are sent directly to your referring physician, who will discuss them with you at a follow-up appointment."
+      "answer": "Your results will be discussed in detail with the Autonomic Neurologist immediately following the testing session. For a copy of the clinical note and interpretation, this must be obtained through Medical Records at the JGH at a later date, or can be requested by your referring provider, who will receive a copy of the notes."
+    },
+    {
+      "question": "What about out-of-province patients?",
+      "answer": "We do accept referrals for autonomic testing for patients from other provinces, although wait times may be slightly longer. We ask that out-of-province patients pay upfront for their assessment. An invoice will be provided for reimbursement submission to your provincial health insurance."
+    },
+    {
+      "question": "Can patients under 18 be referred for testing?",
+      "answer": "Unfortunately, due to safety considerations and limited normative data for patients under 18 years of age, only adult patients are accepted for autonomic testing at this time."
     },
     {
       "question": "Is parking available at Jewish General Hospital?",
-      "answer": "Yes, paid parking is available at the hospital. We recommend using public transit when possible, as parking can be limited."
+      "answer": "Yes, paid indoor and outdoor parking is available at the hospital. Allow at least 30 minutes for parking, especially in winter. See the Patient Instructions page for detailed directions and parking options."
     },
     {
       "question": "Is the referral form available in French?",
